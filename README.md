@@ -13,6 +13,7 @@ I work mainly with **C#**, **TypeScript**, **JavaScript**, **PHP**, **Node.js**,
 - 🎓 Currently studying Information Technology
 - 🧠 Interested in clean architecture, scalable systems, and cloud infrastructure
 - 📚 Always learning and improving as a software developer
+- 👾 Minecraft related content: https://github.com/SkyderG
 
 ---
 
